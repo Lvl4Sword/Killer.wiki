@@ -1,5 +1,6 @@
 The following was pulled from https://docs.microsoft.com/en-us/windows/desktop/CIMWin32Prov/cim-logicaldevice
-```Other (1)
+```
+Other (1)
 
 Unknown (2)
 
