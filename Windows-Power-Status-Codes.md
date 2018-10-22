@@ -1,3 +1,5 @@
+Windows Power Status Codes
+
 The following was pulled from https://docs.microsoft.com/en-us/windows/desktop/api/winbase/ns-winbase-_system_power_status
 ```
 1	High—the battery capacity is at more than 66 percent
