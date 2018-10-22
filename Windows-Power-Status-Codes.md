@@ -5,5 +5,5 @@ The following was pulled from https://docs.microsoft.com/en-us/windows/desktop/a
 4	Critical—the battery capacity is at less than five percent
 8	Charging
 128	No system battery
-255	Unknown status—unable to read the battery flag information 
+255	Unknown status—unable to read the battery flag information
 ```
