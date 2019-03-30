@@ -1,0 +1,2 @@
+1. **Why should I use Killer? I lock my system and never let anyone on it when it's unlocked!**
+Because things like PoisonTap ( https://samy.pl/poisontap/ ) exist that will cause havoc to even a locked system.
