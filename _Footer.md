@@ -12,6 +12,4 @@
 ```
 Questions? Problems?
 
-Visit our Discord or IRC located in the README:
-
-https://github.com/Lvl4Sword/Killer/blob/master/README.md
+Visit our [Discord](https://discord.gg/jKH5bXg) or [IRC](https://webchat.freenode.net/?channels=%23killer)
