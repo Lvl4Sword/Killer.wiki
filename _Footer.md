@@ -10,3 +10,8 @@
     `.                  ___|____________/
       ``````````````````
 ```
+Questions? Problems?
+
+Visit our Discord or IRC located in the README:
+
+https://github.com/Lvl4Sword/Killer/blob/master/README.md
