@@ -1,4 +1,4 @@
-## Welcome to the Killer Wiki!
+## Welcome to the Wiki!
 
 - [Frequently Asked Questions](https://github.com/Lvl4Sword/Killer/wiki/FAQs)
 - [Product/Vendor IDs for USB and Bluetooth](https://github.com/Lvl4Sword/Killer/wiki/Finding-Product-Vendor-IDs-for-USB-and-Bluetooth)
